@@ -21,6 +21,8 @@ Android için öncelikli görev uygulaması (Expo + React Native + TypeScript).
 `npm install && npx expo prebuild -p android && cd android && ./gradlew assembleRelease`
 APK: `android/app/build/outputs/apk/release/app-release.apk`
 
+Her başarılı GitHub Actions derlemesi APK'yı **Releases** sayfasına da ekler.
+
 A ve C'deki APK, şablonun test (debug) anahtarıyla imzalanır: telefona kurmak için uygundur,
 Play Store'a yüklemek için kendi anahtarını tanımlaman gerekir.
 
